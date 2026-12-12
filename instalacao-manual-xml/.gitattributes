@@ -1,0 +1,2 @@
+# Os arquivos do Start precisam chegar byte a byte iguais (o script confere SHA256).
+* -text

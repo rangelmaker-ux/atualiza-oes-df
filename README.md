@@ -18,7 +18,7 @@ Os pacotes serão publicados em GitHub Releases no repositório separado https:/
 
 A chave privada signing.dpapi NÃO deve ser publicada. Ela está protegida por DPAPI para o usuário Windows desta máquina. A chave pública já está incorporada no atualizador. O instalador Windows não possui certificado Authenticode: o Windows pode exibir o aviso de editor desconhecido. A assinatura dos pacotes de atualização é própria e não substitui um certificado Authenticode.
 
-Após cada correção: valide localmente, liste os arquivos necessários, gere pacote incremental, publique os três arquivos na release e aguarde a visita para instalar. Não inclua mudanças de orçamento/XML: o atualizador as rejeita mesmo quando assinadas. Mudanças de bibliotecas podem alterar as peças/consumos de projetos futuros; preservar o exportador não garante valores idênticos se o projeto ou as definições de componentes mudarem.
+Após cada correção: valide localmente, liste os arquivos necessários, gere pacote incremental, publique os três arquivos na release e aguarde a visita para instalar. Não inclua mudanças de orçamento/XML: o atualizador as rejeita mesmo quando assinadas. O exportador XML do orçamento é aplicado à mão na visita, pela pasta `instalacao-manual-xml` (ver LEIAME.md dela); não é release e o atualizador não a baixa. Mudanças de bibliotecas podem alterar as peças/consumos de projetos futuros; preservar o exportador não garante valores idênticos se o projeto ou as definições de componentes mudarem.
 
 ## Falhas e recuperação
 
